@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Nihatcan 👋
 
-<!--
-**HermesS55/HermesS55** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Cybersecurity Learner | Aspiring Penetration Tester
 
-Here are some ideas to get you started:
+I'm building my skills in cybersecurity through hands-on labs, practical exercises, and personal projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My current focus is understanding how networks and web applications work, identifying common security vulnerabilities, and learning how to document technical findings.
+
+## 🔐 Areas of Interest
+
+- Web Application Security
+- Penetration Testing
+- Network Security
+- Linux
+- Vulnerability Assessment
+
+## 🛠️ Tools & Technologies
+
+**Currently learning and practicing:**
+
+- Burp Suite
+- Nmap
+- Wireshark
+- Kali Linux
+- ffuf
+- Subfinder
+- httpx
+- Python
+
+## 🧪 Hands-on Practice
+
+- TryHackMe
+- Hack The Box
+- PortSwigger Web Security Academy
+- Authorized Bug Bounty Programs
+
+## 📂 Featured Repository
+
+- [Cybersecurity Portfolio](https://github.com/HermesS55/cybersecurity-portfolio) — My hands-on labs, technical notes, scripts, and security reports.
+
+## 🎯 Current Goal
+
+Develop practical penetration testing skills, strengthen my networking and web security fundamentals, and build a portfolio based on real hands-on experience.
+
+## 📫 Connect
+
+- GitHub: [@HermesS55](https://github.com/HermesS55)
+- Medium: [My Technical Articles](https://medium.com/@HermesS55)
+
+
