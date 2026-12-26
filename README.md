@@ -1,73 +1,46 @@
-# Nihatcan Satıroğlu
+# Nihatcan Şatıroğlu
 
-**Aspiring SOC analyst. I run attacks in my own lab, then look for the traces they leave in the logs.**
+**I break into practice machines, then learn to spot the same tricks in the logs.**
 
-📍 Samsun, Turkey · Open to internships and junior roles (SOC, IT support, NOC), on-site or remote
+📍 Samsun, Turkey · Looking for my first role: **SOC analyst, junior pentester, IT support or NOC**. Internships welcome, on-site or remote.  
+📫 [nihatcan55508@gmail.com](mailto:nihatcan55508@gmail.com)
 
-## What I'm working on
+## Start with these two
 
-- **Now:** Windows event logs and PowerShell. I wrote small scripts that decode Base64-encoded commands and flag suspicious ones.
-- **Next:** Sysmon, then a Wazuh home lab with my own detection rules.
+### 🔵 Defense: [Investigating an encoded PowerShell command](https://github.com/HermesS55/cybersecurity-portfolio/blob/main/reports/encoded-powershell.md)
 
-## Projects
+I wrote a log filter for hidden PowerShell commands, then got past it by shortening one parameter to `-enc`. The fixed filter turned up an event I did not recognise, so I decoded it, traced where it came from and closed the case.
 
-**[Torqvia](https://torqvia.net)**: a marketplace connecting vehicle owners with mechanics, which I design, build and run solo using AI coding tools.
-React, Vite, Supabase, Vercel. A review of its database access rules (Row Level Security) found and fixed a privilege escalation flaw that let users change their own role.
+`Windows Event Logs` `PowerShell` `Base64` `MITRE ATT&CK`
 
-**[Cybersecurity Portfolio](https://github.com/HermesS55/cybersecurity-portfolio)**: my lab reports, scripts and detection notes. Start with [Investigating an encoded PowerShell command](https://github.com/HermesS55/cybersecurity-portfolio/blob/main/reports/encoded-powershell.md).
+### 🔴 Offense: [Pickle Rick, from web page to root](https://medium.com/@HermesS55/pickle-rick-web-enumerasyonundan-roota-tam-bir-s%C4%B1zma-hikayesi-a7e869798af6) (in Turkish)
 
-## Write-ups (in Turkish)
+A full TryHackMe machine: a username left in the page source, a login page found with ffuf, a reverse shell through a command panel, then root through a careless `sudo` rule.
 
-- [Pickle Rick: from web enumeration to root](https://medium.com/@HermesS55/pickle-rick-web-enumerasyonundan-roota-tam-bir-s%C4%B1zma-hikayesi-a7e869798af6)
-- [Capture!: brute-forcing a CAPTCHA-protected login](https://medium.com/@HermesS55/capture-captcha-korumal%C4%B1-login-sayfas%C4%B1n%C4%B1-brute-force-ile-a%C5%9Fmak-025e1b3fdd45)
-- [Mr. Robot CTF](https://medium.com/@HermesS55/tryhackme-mr-robot-ctf-walkthrough-0978630baaec)
+`Nmap` `ffuf` `Reverse shell` `Linux privilege escalation`
 
-All testing is done in TryHackMe rooms or my own lab.
+## What I've done so far
 
-## Tools
+- **Finished OverTheWire Bandit**, all the way to the last level. I got through it with hints instead of ready answers, and learned SSH, file permissions, cron jobs, Git and shell scripting along the way.
+- **Caught a password attack in Windows logs.** On my own test account I entered four wrong passwords and then the right one, then found the pattern: failed logons (Event ID 4625) followed four seconds later by a successful one (4624).
+- **Sold a website to a real client.** I built it with AI coding tools and still handle the client's change requests.
 
-| Area | Tools |
-|---|---|
-| Security | Nmap, Burp Suite, Wireshark, ffuf, Kali Linux |
-| Logs and scripting | Windows Event Viewer, PowerShell, Python (learning) |
-| Web projects | Supabase, Vercel, Git, AI-assisted development |
+## What I'm building
 
-## Contact
+- **[Cybersecurity Portfolio](https://github.com/HermesS55/cybersecurity-portfolio)**: my lab reports, detection queries and PowerShell scripts.
+- **[@nihatsec](https://instagram.com/nihatsec)**: short videos in Turkish that show an attack and the trace it leaves in the logs.
+- **[Torqvia](https://torqvia.net)**: a marketplace connecting vehicle owners with mechanics. I run it solo, from product to launch, and build it with AI coding tools (React, Supabase, Vercel).
 
-[Medium](https://medium.com/@HermesS55) · [Instagram @nihatsec](https://instagram.com/nihatsec)# Nihatcan Şatıroğlu
-
-**Aspiring SOC analyst with a web development background. I run attacks in my own lab, then look for the traces they leave in the logs.**
-
-📍 Samsun, Turkey · Open to internships and junior roles (SOC, IT support, NOC), on-site or remote
-
-## What I'm working on
-
-- **Now:** Windows event logs and PowerShell. I wrote small scripts that decode Base64-encoded commands and flag suspicious ones.
-- **Next:** Sysmon, then a Wazuh home lab with my own detection rules.
-
-## Projects
-
-**[Torqvia](https://torqvia.net)**: a marketplace connecting vehicle owners with mechanics, which I build and run solo.
-React, Vite, Supabase, Vercel. I audited its database access rules (Row Level Security) and fixed a privilege escalation flaw that let users change their own role.
-
-**[Cybersecurity Portfolio](https://github.com/HermesS55/cybersecurity-portfolio)**: my lab reports, scripts and detection notes.
-
-## Write-ups (in Turkish)
-
-- [Pickle Rick: from web enumeration to root](https://medium.com/@HermesS55/pickle-rick-web-enumerasyonundan-roota-tam-bir-s%C4%B1zma-hikayesi-a7e869798af6)
-- [Capture!: brute-forcing a CAPTCHA-protected login](https://medium.com/@HermesS55/capture-captcha-korumal%C4%B1-login-sayfas%C4%B1n%C4%B1-brute-force-ile-a%C5%9Fmak-025e1b3fdd45)
-- [Mr. Robot CTF](https://medium.com/@HermesS55/tryhackme-mr-robot-ctf-walkthrough-0978630baaec)
-
-All testing is done in TryHackMe rooms or my own lab.
-
-## Tools
+## Tools I use
 
 | Area | Tools |
 |---|---|
-| Security | Nmap, Burp Suite, Wireshark, ffuf, Kali Linux |
-| Logs and scripting | Windows Event Viewer, PowerShell, Python (learning) |
-| Development | JavaScript, Node.js, React, Supabase, Git |
+| Offense | Kali Linux, Nmap, Burp Suite, ffuf |
+| Defense | Windows Event Logs, PowerShell, Wireshark |
+| Learning | Python now, then Sysmon and Wazuh |
 
-## Contact
+## More write-ups (in Turkish)
 
-[Medium](https://medium.com/@HermesS55) · [Instagram @nihatsec](https://instagram.com/nihatsec)
+[Capture!](https://medium.com/@HermesS55/capture-captcha-korumal%C4%B1-login-sayfas%C4%B1n%C4%B1-brute-force-ile-a%C5%9Fmak-025e1b3fdd45) · [Mr. Robot](https://medium.com/@HermesS55/tryhackme-mr-robot-ctf-walkthrough-0978630baaec) · [Room 404](https://medium.com/@HermesS55/tryhackme-room-404-walkthrough-ve-%C3%B6%C4%9Frenme-notlar%C4%B1-3a4e97756581)
+
+<sub>All testing is done on my own machine or on TryHackMe and OverTheWire.</sub>
