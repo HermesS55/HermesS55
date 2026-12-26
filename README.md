@@ -1,50 +1,37 @@
-# Hi, I'm Nihatcan 👋
+# Nihatcan Satıroğlu
 
-### Cybersecurity Learner | Aspiring Penetration Tester
+**Aspiring SOC analyst with a web development background. I run attacks in my own lab, then look for the traces they leave in the logs.**
 
-I'm building my skills in cybersecurity through hands-on labs, practical exercises, and personal projects.
+📍 Samsun, Turkey · Open to internships and junior roles (SOC, IT support, NOC), on-site or remote
 
-My current focus is understanding how networks and web applications work, identifying common security vulnerabilities, and learning how to document technical findings.
+## What I'm working on
 
-## 🔐 Areas of Interest
+- **Now:** Windows event logs and PowerShell. I wrote small scripts that decode Base64-encoded commands and flag suspicious ones.
+- **Next:** Sysmon, then a Wazuh home lab with my own detection rules.
 
-- Web Application Security
-- Penetration Testing
-- Network Security
-- Linux
-- Vulnerability Assessment
+## Projects
 
-## 🛠️ Tools & Technologies
+**[Torqvia](https://torqvia.net)**: a marketplace connecting vehicle owners with mechanics, which I build and run solo.
+React, Vite, Supabase, Vercel. I audited its database access rules (Row Level Security) and fixed a privilege escalation flaw that let users change their own role.
 
-**Currently learning and practicing:**
+**[Cybersecurity Portfolio](https://github.com/HermesS55/cybersecurity-portfolio)**: my lab reports, scripts and detection notes.
 
-- Burp Suite
-- Nmap
-- Wireshark
-- Kali Linux
-- ffuf
-- Subfinder
-- httpx
-- Python
+## Write-ups (in Turkish)
 
-## 🧪 Hands-on Practice
+- [Pickle Rick: from web enumeration to root](https://medium.com/@HermesS55/pickle-rick-web-enumerasyonundan-roota-tam-bir-s%C4%B1zma-hikayesi-a7e869798af6)
+- [Capture!: brute-forcing a CAPTCHA-protected login](https://medium.com/@HermesS55/capture-captcha-korumal%C4%B1-login-sayfas%C4%B1n%C4%B1-brute-force-ile-a%C5%9Fmak-025e1b3fdd45)
+- [Mr. Robot CTF](https://medium.com/@HermesS55/tryhackme-mr-robot-ctf-walkthrough-0978630baaec)
 
-- TryHackMe
-- Hack The Box
-- PortSwigger Web Security Academy
-- Authorized Bug Bounty Programs
+All testing is done in TryHackMe rooms or my own lab.
 
-## 📂 Featured Repository
+## Tools
 
-- [Cybersecurity Portfolio](https://github.com/HermesS55/cybersecurity-portfolio) — My hands-on labs, technical notes, scripts, and security reports.
+| Area | Tools |
+|---|---|
+| Security | Nmap, Burp Suite, Wireshark, ffuf, Kali Linux |
+| Logs and scripting | Windows Event Viewer, PowerShell, Python (learning) |
+| Development | JavaScript, Node.js, React, Supabase, Git |
 
-## 🎯 Current Goal
+## Contact
 
-Develop practical penetration testing skills, strengthen my networking and web security fundamentals, and build a portfolio based on real hands-on experience.
-
-## 📫 Connect
-
-- GitHub: [@HermesS55](https://github.com/HermesS55)
-- Medium: [My Technical Articles](https://medium.com/@HermesS55)
-
-
+[Medium](https://medium.com/@HermesS55) · [Instagram @nihatsec](https://instagram.com/nihatsec)
