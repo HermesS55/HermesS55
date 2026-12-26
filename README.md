@@ -1,4 +1,4 @@
-# Nihatcan Satıroğlu
+# Nihatcan Şatıroğlu
 
 **Aspiring SOC analyst with a web development background. I run attacks in my own lab, then look for the traces they leave in the logs.**
 
