@@ -33,11 +33,15 @@ A full TryHackMe machine: a username left in the page source, a login page found
 
 ## Tools I use
 
-| Area | Tools |
-|---|---|
-| Offense | Kali Linux, Nmap, Burp Suite, ffuf |
-| Defense | Windows Event Logs, PowerShell, Wireshark |
-| Learning | Python now, then Sysmon and Wazuh |
+| Area | Tools | What I did with them |
+|---|---|---|
+| 🔴 Offense | Kali Linux, Nmap, ffuf, SecLists, Burp Suite | Solved TryHackMe machines: scanning, finding hidden pages, getting to root |
+| 🔵 Log analysis | Windows Event Logs, PowerShell | [Found and decoded a hidden command](https://github.com/HermesS55/cybersecurity-portfolio/blob/main/reports/encoded-powershell.md), spotted a password attack (4625 → 4624) |
+| 🌐 Network & files | Wireshark, ExifTool | Saw my own Nmap scan in the traffic, pulled a photo out of an HTTP capture and read its GPS data |
+| 🍯 Honeypots | Cowrie, Docker, Python | [Attacked my own Cowrie honeypot](https://github.com/HermesS55/cybersecurity-portfolio/blob/main/reports/cowrie-honeypot.md) and found what gives it away |
+| 🧪 Lab | VMware, Linux command line, Git | Run attacker and target on my own computer |
+
+**Learning now:** Python, Sysmon · **Next:** Active Directory, Wazuh
 
 ## More write-ups (in Turkish)
 
