@@ -22,7 +22,7 @@ A full TryHackMe machine: a username left in the page source, a login page found
 ## What I've done so far
 
 - **Finished OverTheWire Bandit**, all the way to the last level. I got through it with hints instead of ready answers, and learned SSH, file permissions, cron jobs, Git and shell scripting along the way.
-- **Caught a password attack in Windows logs.** On my own test account I entered four wrong passwords and then the right one, then found the pattern: failed logons (Event ID 4625) followed four seconds later by a successful one (4624).
+- **[Investigated failed logons in Windows logs](https://github.com/HermesS55/cybersecurity-portfolio/blob/main/reports/failed-logons.md).** The status codes disproved my first explanation: four attempts were wrong passwords, the fifth was blocked by an account restriction.
 - **Sold a website to a real client.** I built it with AI coding tools and still handle the client's change requests.
 
 ## What I'm building
@@ -36,7 +36,7 @@ A full TryHackMe machine: a username left in the page source, a login page found
 | Area | Tools | What I did with them |
 |---|---|---|
 | 🔴 Offense | Kali Linux, Nmap, ffuf, SecLists, Burp Suite | Solved TryHackMe machines: scanning, finding hidden pages, getting to root |
-| 🔵 Log analysis | Windows Event Logs, PowerShell | [Found and decoded a hidden command](https://github.com/HermesS55/cybersecurity-portfolio/blob/main/reports/encoded-powershell.md), spotted a password attack (4625 → 4624) |
+| 🔵 Log analysis | Windows Event Logs, PowerShell | [Found and decoded a hidden command](https://github.com/HermesS55/cybersecurity-portfolio/blob/main/reports/encoded-powershell.md), [read 4625 status codes](https://github.com/HermesS55/cybersecurity-portfolio/blob/main/reports/failed-logons.md) to find out why logons failed |
 | 🌐 Network & files | Wireshark, ExifTool | Saw my own Nmap scan in the traffic, pulled a photo out of an HTTP capture and read its GPS data |
 | 🍯 Honeypots | Cowrie, Docker, Python | [Attacked my own Cowrie honeypot](https://github.com/HermesS55/cybersecurity-portfolio/blob/main/reports/cowrie-honeypot.md) and found what gives it away |
 | 🧪 Lab | VMware, Linux command line, Git | Run attacker and target on my own computer |
